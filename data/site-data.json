@@ -51,12 +51,12 @@
   },
   "about": {
     "paragraphsEn": [
-      "I am a senior undergraduate student in the <strong>College of Information Engineering</strong> at <strong>Northwest A&F University</strong> (Project 985 & 211), pursuing a B.S. in Computer Science and Technology (GPA: <strong>3.3/4.0</strong>, 83.07/100, Rank: <strong>top 19.35%</strong>; Grade A in <em>Probability & Statistics</em>, A- in <em>Advanced Mathematics</em>, <em>Linear Algebra</em>, <em>C Programming</em>, and <em>Operating Systems</em>).",
-      "My research focuses on <strong>lightweight and transferable computer vision</strong>, <strong>3D point cloud perception</strong>, <strong>few-sample learning</strong>, and <strong>end-to-end intelligent systems</strong> across smart agriculture and industrial visual inspection. I have authored papers as first author in <em>Agriculture</em> (JCR Q1, under review) and <em>Proc. SPIE (MVDL 2026)</em>, co-invented a national patent, and led two national software copyrights. Previously, I also worked as a Data Development Intern at <strong>Taibao Technology (China Pacific Insurance Group)</strong> in Shanghai, focusing on financial LLM benchmarks and domain fine-tuning."
+      "I am a senior undergraduate student in the <strong>College of Information Engineering</strong> at <strong>Northwest A&F University</strong> (Project 985 & 211), pursuing a B.S. in Computer Science and Technology. I will join <strong>The Hong Kong University of Science and Technology (Guangzhou)</strong> after August 2027.",
+      "My research focuses on <strong>lightweight and transferable computer vision</strong>, <strong>3D point cloud perception</strong>, <strong>few-sample learning</strong>, and <strong>end-to-end intelligent systems</strong> across smart agriculture and industrial visual inspection."
     ],
     "paragraphsZh": [
-      "我是<strong>西北农林科技大学</strong>（国家 985 / 211 工程高校）信息工程学院计算机科学与技术专业 2023 级本科生（GPA：<strong>3.3/4.0</strong>，加权平均分 83.07，专业排名前 <strong>19.35%</strong>；概率论与数理统计 A，高等数学、线性代数、C 语言程序设计、操作系统均为 A-）。",
-      "我的研究兴趣聚焦于<strong>轻量化与可迁移计算机视觉</strong>、<strong>三维点云分割与配准</strong>、<strong>小样本高维特征学习</strong>以及面向智慧农业与工业质检的<strong>端到端智能系统</strong>。本科期间以第一作者在 <em>Proc. SPIE (MVDL 2026)</em> 发表论文、在 JCR 一区期刊 <em>Agriculture</em> 投稿在审论文 1 篇，申请国家专利 1 项并获批国家计算机软件著作权 2 项；同时曾在上海<strong>太保科技有限公司（中国太平洋保险集团）</strong>大数据服务集群担任数据开发实习生，负责金融保险领域大模型评测基准构建与微调优化。"
+      "我是<strong>西北农林科技大学</strong>（国家 985 / 211 工程高校）信息工程学院计算机科学与技术专业 2023 级本科生，将在2027年8月之后加入<strong>香港科技大学（广州）</strong>。",
+      "我的研究兴趣聚焦于<strong>轻量化与可迁移计算机视觉</strong>、<strong>三维点云分割与配准</strong>、<strong>小样本高维特征学习</strong>以及面向智慧农业与工业质检的<strong>端到端智能系统</strong>。"
     ],
     "interests": [
       {
